@@ -1,0 +1,12 @@
+toml
+name = "erdos_straus_parametric"
+version = "0.1.0"
+defaultTargets = ["QuadraticEquivalence"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com"
+rev = "master"
+
+[[lean_lib]]
+name = "QuadraticEquivalence"
